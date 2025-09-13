@@ -1,0 +1,17 @@
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+
+class Course extends Model
+{
+    protected $fillable = [
+        'apply_count',
+    ];
+    public function university()
+    {
+        return $this->belongsTo(University::class);
+    }
+}
